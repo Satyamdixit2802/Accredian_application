@@ -3,14 +3,14 @@ const Client = () => {
   return (
   
       
-       <section id="stats" w-full>
+       <section  className="w-full" id="clients">
         <div className="flex flex-col items-center justify-between px-8">
-            <div>
-                <h1 className="text-4xl">Our Proven<span className="text-[#2F80ED]">Partnerships</span></h1>
-                <p>Successful Collaborations With the <span className="text-[#2F80ED]" >Industry's Best</span></p>
+            <div className="flex flex-col gap-3 mb-10 items-center justify-center">
+                <h2 className="text-4xl font-bold">Our Proven <span className="text-[#2F80ED]">Partnerships</span></h2>
+                <p className="text-lg">Successful Collaborations With the <span className="text-[#2F80ED]" >Industry's Best</span></p>
             </div>
-            <div flex>
-
+            <div >
+           
             </div>
     </div>
    

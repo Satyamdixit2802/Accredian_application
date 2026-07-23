@@ -1,6 +1,9 @@
 'use client'
+import AccredianEdge from "@/components/sections/AccredianEdge";
+import Client from "@/components/sections/Client";
 import Hero from "@/components/sections/Hero"
 import Stats from "@/components/sections/Stats"
+import CAT from "@/components/sections/CAT"
 
 
 
@@ -13,7 +16,9 @@ export default function Home() {
        
           <Hero />
           <Stats/>
-       
+          <Client />
+          <AccredianEdge />
+          <CAT />
        
         
        

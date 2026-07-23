@@ -9,7 +9,7 @@ import Image from 'next/image'
 const Navbar = () => {
   const pathName = usePathname();
   return (
-    <header className="mb-1 flex items-center justify-center">
+    <header className=" flex items-center justify-center">
       <nav
         aria-label="Primary navigation"
         className="fixed top-0 left-0 right-0 z-50  flex h-20 w-full items-center justify-between border-b-gray-300 px-18 py-2  shadow-2xl bg-white"
