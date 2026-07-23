@@ -11,7 +11,7 @@ const clientLogos = [
 
 const Client = () => {
   return (
-    <section className="w-full" id="clients">
+    <section className="w-full mt-20" id="clients">
       <div className="mx-auto flex w-full max-w-7xl flex-col items-center px-8">
         <div className="mb-10 flex flex-col items-center justify-center gap-3 text-center">
           <h2 className="text-4xl font-bold">
@@ -22,7 +22,7 @@ const Client = () => {
             <span className="text-[#2F80ED]">Industry&apos;s Best</span>
           </p>
         </div>
-        <ul className="flex flex-1 items-center justify-end">
+        <ul className="flex flex-1 items-center justify-end  mt-15">
           {clientLogos.map((logo) => (
             <li key={logo.src}>
               <Clientlogo src={logo.src} alt={logo.alt} />

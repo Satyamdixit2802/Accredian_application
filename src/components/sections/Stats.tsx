@@ -2,8 +2,8 @@
 
 const Stats = () => {
   return (
-        <section id="stats" className="w-full">
-            <div className="mx-auto flex w-full max-w-7xl flex-col items-center px-6 md:px-8">
+        <section id="stats" className="w-full mt-20">
+            <div className="mx-auto flex w-full max-w-7xl flex-col gap-8 items-center px-6 md:px-8">
                 <div className="mb-10 flex flex-col items-center justify-center gap-3 text-center">
                     <h2 className="text-4xl font-bold">
                         Our <span className="text-[#2F80ED]">Track Record</span>

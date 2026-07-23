@@ -4,6 +4,8 @@ import Client from "@/components/sections/Client";
 import Hero from "@/components/sections/Hero"
 import Stats from "@/components/sections/Stats"
 import CAT from "@/components/sections/CAT"
+import HowItWorks from "@/components/sections/HowItWorks";
+import Testimonials from "@/components/sections/Testimonials";
 
 
 
@@ -19,6 +21,8 @@ export default function Home() {
           <Client />
           <AccredianEdge />
           <CAT />
+          <HowItWorks />
+          <Testimonials/>
        
         
        
