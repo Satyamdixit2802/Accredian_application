@@ -2,7 +2,9 @@
 
 A responsive partial clone of the **Accredian Enterprise** website built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**. This project was developed as part of the **Full Stack Developer Intern Assignment**.
 
+🔗 Live Demo
 
+Vercel: https://accredian-application.vercel.app/
 
 ## 📂 GitHub Repository
 

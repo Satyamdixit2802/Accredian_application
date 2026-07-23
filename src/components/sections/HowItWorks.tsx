@@ -13,25 +13,25 @@ const HowItWorks = () => {
                         <span className="text-[#2F80ED]">Skill Development</span>
                     </p>
                 </div>
-               <div className="flex justify-center py-20 gap-10">
+               <div className="grid w-full grid-cols-1 place-items-center gap-10 py-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8 xl:gap-12">
                   <Skill
-        step={1}
-        image="/svgexport-14.svg"
-        title="Skill Gap Analysis"
-        description="Assess team skill gaps and developmental needs."
-      />
+                    step={1}
+                    image="/svgexport-14.svg"
+                    title="Skill Gap Analysis"
+                    description="Assess team skill gaps and developmental needs."
+                  />
                   <Skill
-        step={2}
-        image="/svgexport-15.svg"
-        title="Customized Training Plan"
-        description="Create a tailored roadmap addressing organizational goals."
-      />
+                    step={2}
+                    image="/svgexport-15.svg"
+                    title="Customized Training Plan"
+                    description="Create a tailored roadmap addressing organizational goals."
+                  />
                   <Skill
-        step={3}
-        image="/svgexport-16.svg"
-        title="Flexible Program Delivery"
-        description="Deliver adaptable programs aligned with industry and organizational needs."
-      />
+                    step={3}
+                    image="/svgexport-16.svg"
+                    title="Flexible Program Delivery"
+                    description="Deliver adaptable programs aligned with industry and organizational needs."
+                  />
                </div>
         
             </div>

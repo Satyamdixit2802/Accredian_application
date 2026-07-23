@@ -7,46 +7,29 @@ interface SkillProps {
   description: string;
 }
 
-const Skill = ({
-  step,
-  image,
-  title,
-  description,
-}: SkillProps) => {
+const Skill = ({ step, image, title, description }: SkillProps) => {
   return (
-    <div className="relative w-full max-w-[150px] rounded-3xl border border-[#69A9FF] bg-[#EEF5FF] px-8 py-10 shadow-lg">
+    <div className="relative mx-auto flex aspect-square w-full max-w-[280px] flex-col items-center justify-between rounded-3xl border border-[#69A9FF] bg-[#EEF5FF] px-5 py-7 shadow-lg sm:max-w-[300px] lg:max-w-[320px]">
+      {/* Left accent */}
+      <div className="absolute top-1/2 -left-[10px] h-[65%] w-[10px] -translate-y-1/2 rounded-full bg-[#2F80ED]" />
 
-      {/* Left Accent */}
-      <div className="absolute -left-[10px] top-1/2 h-44 w-[10px] -translate-y-1/2 rounded-full bg-[#2F80ED]" />
+      {/* Right accent */}
+      <div className="absolute top-1/2 -right-[10px] h-[65%] w-[10px] -translate-y-1/2 rounded-full bg-[#2F80ED]" />
 
-      {/* Right Accent */}
-      <div className="absolute -right-[10px] top-1/2 h-44 w-[10px] -translate-y-1/2 rounded-full bg-[#2F80ED]" />
-
-      {/* Step Number */}
-      <div className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#69A9FF] bg-white text-xl font-bold text-black shadow-sm">
+      {/* Step number */}
+      <div className="absolute top-5 left-5 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#69A9FF] bg-white text-lg font-bold text-gray-900 shadow-sm">
         {step}
       </div>
 
       {/* Icon */}
-      <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-[#2F80ED] shadow-xl">
-        <Image
-          src={image}
-          alt={title}
-          width={20}
-          height={20}
-          className="object-contain"
-        />
+      <div className="mt-8 flex h-20 w-20 items-center justify-center rounded-full bg-[#2F80ED] shadow-lg sm:h-[88px] sm:w-[88px]">
+        <Image src={image} alt={title} width={36} height={36} className="object-contain" />
       </div>
 
       {/* Content */}
-      <div className="mt-8 text-center">
-        <h3 className="text-4xl font-bold text-[#111827]">
-          {title}
-        </h3>
-
-        <p className="mt-5 text-2xl leading-relaxed text-gray-700">
-          {description}
-        </p>
+      <div className="mt-auto w-full text-center">
+        <h3 className="text-base font-bold text-[#111827] sm:text-lg">{title}</h3>
+        <p className="mt-2 text-sm leading-relaxed text-gray-600">{description}</p>
       </div>
     </div>
   );

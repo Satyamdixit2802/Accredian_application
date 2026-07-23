@@ -126,6 +126,6 @@
     font-family: var(--font-inter), sans-serif;
   }
   html {
-    @apply font-sans;
+    @apply font-sans scroll-smooth;
   }
 }
