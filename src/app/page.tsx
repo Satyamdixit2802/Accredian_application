@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <div className="flex min-h-screen flex-col">
      
-      <main className="flex  flex-col gap-16 mt-35  items-center jsutify-between px-30">
+      <main className="mt-35 flex w-full flex-col items-center justify-between gap-16 px-6 md:px-8">
        
           <Hero />
           <Stats/>
